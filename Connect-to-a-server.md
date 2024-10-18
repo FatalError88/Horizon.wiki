@@ -1,0 +1,2 @@
+in order to connect to a server in the Horizon Client you need to enter the IP or DNS of the server you are trying to connect to when starting the Client then enter the Port that the server is open at (the default is 12345 (yes rreally creative))
+Done! you have now connected to the server
